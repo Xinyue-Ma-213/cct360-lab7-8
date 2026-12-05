@@ -11,5 +11,6 @@ const items = [
   { id: 5, title: "Sweet Tofu Pudding", category: "Snacks", price: 4 },
   { id: 6, title: "Matcha Mochi", category: "Snacks", price: 3 },
   { id: 7, title: "Teriyaki Tofu Rice Bowl", category: "Meals", price: 10 },
-  { id: 8, title: "Sesame Noodles", category: "Meals", price: 8 }
+  { id: 8, title: "Sesame Noodles", category: "Meals", price: 8 },
+  { id: 9, title: "Red Bean Toast", category: "Snacks", price: 4 }
 ];
