@@ -61,6 +61,7 @@ function cardHTML(item) {
             type="button"
             class="btn btn-outline-primary save-btn"
             data-id="${item.id}"
+            aria-label="Save ${item.title}"
             aria-pressed="false"
           >Save</button>
         </div>
@@ -84,6 +85,11 @@ tourList.addEventListener("click", function (event) {
   const isSaved = button.classList.toggle("is-saved");
 
   button.textContent = isSaved ? "Saved" : "Save";
+  const item = items.find(item => String(item.id) === button.dataset.id);
+button.setAttribute(
+  "aria-label",
+  `${isSaved ? "Unsave" : "Save"} ${item.title}`
+);
   button.setAttribute("aria-pressed", String(isSaved));
 
   savedCount.textContent =
